@@ -5,6 +5,8 @@
 **Can small, open AI models read scientific articles and turn them into structured, machine-readable knowledge?**
 This project measures it: two open-weight language models, five research articles, 280 answers checked against the source text.
 
+**[Open live demo](https://mohsin-azhar024.github.io/Portfolio-Moshin-Azhar/demo-knowledge-graphs.html)** (project results, runs in the browser)
+
 *Master's project in "Linked Open Data and Knowledge Graphs", M.Sc. Digital Sciences, TH Köln, winter semester 2026/27. Work in progress: the experiments are finished, the final presentation and report follow in early 2027.*
 
 ## Results at a glance
